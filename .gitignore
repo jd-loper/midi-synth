@@ -1,0 +1,43 @@
+# Build directories
+build/
+Debug/
+Release/
+
+# IDE and editor
+.vscode/
+.settings/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# CMake
+CMakeUserPresets.json
+CMakeFiles/
+
+# Object files and libraries
+*.o
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+
+# Compiled outputs
+*.elf
+*.hex
+*.bin
+*.map
+
+# Dependencies
+/external/
+/vendor/
+/lib/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+*.swp
